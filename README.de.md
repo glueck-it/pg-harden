@@ -392,6 +392,8 @@ keine Norm- oder CIS-Texte. Zwingende gesetzliche Haftung (insbesondere für Vor
 ## Verwandte Projekte und Schulungen
 
 - **[Produktseite pg-harden](https://dozent.net/produkte/pg-harden)** — Überblick mit Beispielausgaben.
+- **[pg-harden auf PGXN](https://pgxn.org/dist/pg-harden/)** — Release-Archiv im PostgreSQL Extension Network. pg-harden ist keine
+  Server-Erweiterung: Ein `CREATE EXTENSION` gibt es nicht.
 - **[pg-clusterbackup](https://github.com/glueck-it/pg-clusterbackup)** — sichert jede Datenbank jedes laufenden PostgreSQL-Clusters in einem
   zeitgesteuerten Job (PHP, Bash, PowerShell).
 - **[PostgreSQL Konfigurator](https://dozent.net/produkte/postgresql-konfigurator)** — Webwerkzeug für hardwareangepasste `postgresql.conf`-Konfigurationen.
@@ -413,5 +415,5 @@ Programmiersprachen. Ein großer Teil der Projektarbeit sind Migrationen nach Po
 - Seminare zu [PostgreSQL-Administration](https://dozent.net/seminare/postgresql/postgresql-administration),
   [Performance Tuning](https://dozent.net/seminare/postgresql/postgresql-performance-tuning),
   [PL/pgSQL](https://dozent.net/seminare/postgresql/plpgsql-programmierung), SQL Server (T-SQL/SSRS/SSAS),
-  [PHP](https://dozent.net/seminare/programmieren/php), JS und weiteren Webtechnologien.
+  [PHP](https://dozent.net/seminare/programmieren/php/), JS und weiteren Webtechnologien.
 - Außerdem entsteht [Inside Filings](https://inside-filings.com/news) — auffällige Insider-, Kongress-/Weißes-Haus- und 13F-Bewegungen aus SEC-Meldungen und weiteren amtlichen Veröffentlichungen.

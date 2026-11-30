@@ -361,6 +361,8 @@ pseudonymization of reports, BSI identifiers, OSCAL, English output texts. See [
 ## Related projects and training
 
 - **[pg-harden product page](https://dozent.net/produkte/pg-harden)** (German) — overview with sample output.
+- **[pg-harden on PGXN](https://pgxn.org/dist/pg-harden/)** — release archive on the PostgreSQL Extension Network. pg-harden is not a server
+  extension: there is nothing to `CREATE EXTENSION`.
 - **[pg-clusterbackup](https://github.com/glueck-it/pg-clusterbackup)** — backs up every database of every running PostgreSQL cluster in one
   scheduled job (PHP, Bash, PowerShell).
 - **[PostgreSQL Konfigurator](https://dozent.net/produkte/postgresql-konfigurator)** — a web-based tool to generate optimized, hardware-tailored
@@ -389,6 +391,6 @@ programming languages. A lot of my current project work is migrating databases t
 - I also run seminars (German) on [PostgreSQL administration](https://dozent.net/seminare/postgresql/postgresql-administration),
   [performance tuning](https://dozent.net/seminare/postgresql/postgresql-performance-tuning),
   [PL/pgSQL](https://dozent.net/seminare/postgresql/plpgsql-programmierung), SQL Server (T-SQL/SSRS/SSAS),
-  [PHP](https://dozent.net/seminare/programmieren/php), JS, and other web technologies.
+  [PHP](https://dozent.net/seminare/programmieren/php/), JS, and other web technologies.
 - I'm also building [Inside Filings](https://inside-filings.com/news) — tracking notable insider, congressional/White House, and 13F fund moves
   from SEC filings and other official disclosures.
