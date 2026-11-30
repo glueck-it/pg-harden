@@ -1,0 +1,50 @@
+{
+  "name": "pg-harden",
+  "abstract": "PostgreSQL security audit and hardening command-line tool",
+  "description": "pg-harden has 86 security rules: 74 check a PostgreSQL instance (postgresql.conf, pg_hba.conf, TLS, SCRAM, roles, privileges, weak passwords, operating system) and 12 audit the client machine you connect from. It writes a change plan with rollback and applies selected fixes with lockout protection. A PHP 8.3 command-line tool, not a server extension: there is nothing to CREATE EXTENSION. The tool's output is in German.",
+  "version": "0.4.1",
+  "maintainer": [
+    "Frank Glück <glueck@dozent.net>"
+  ],
+  "license": "mit",
+  "provides": {
+    "pg-harden": {
+      "abstract": "PostgreSQL security audit and hardening command-line tool",
+      "file": "pg-harden.php",
+      "docfile": "README.md",
+      "version": "0.4.1"
+    }
+  },
+  "prereqs": {
+    "runtime": {
+      "requires": {
+        "PostgreSQL": "14.0.0"
+      }
+    }
+  },
+  "resources": {
+    "homepage": "https://dozent.net/produkte/pg-harden",
+    "bugtracker": {
+      "web": "https://github.com/glueck-it/pg-harden/issues"
+    },
+    "repository": {
+      "url": "https://github.com/glueck-it/pg-harden.git",
+      "web": "https://github.com/glueck-it/pg-harden",
+      "type": "git"
+    }
+  },
+  "release_status": "stable",
+  "meta-spec": {
+    "version": "1.0.0",
+    "url": "https://pgxn.org/meta/spec.txt"
+  },
+  "tags": [
+    "security",
+    "hardening",
+    "audit",
+    "pg_hba",
+    "scram",
+    "tls",
+    "command-line"
+  ]
+}
